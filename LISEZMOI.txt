@@ -1,0 +1,33 @@
+CLEMS K BEAUTY - site
+=====================
+
+Ouvrir le site : double-cliquez sur index.html.
+
+AJOUTER LES PHOTOS
+Mettez les photos dans le dossier "images", à côté de index.html, avec exactement ces noms :
+
+  images/hero.jpg      -> grande photo du haut (format vertical de préférence)
+  images/inspi-1.jpg   -> galerie, photo 1
+  images/inspi-2.jpg   -> galerie, photo 2
+  images/inspi-3.jpg   -> galerie, photo 3
+  images/inspi-4.jpg   -> galerie, photo 4
+  images/inspi-5.jpg   -> galerie, photo 5
+
+Si une photo manque, l'illustration dessinée reste affichée à sa place.
+
+Photos gratuites conseillées (licence Unsplash, usage commercial autorisé).
+Ouvrez chaque lien, cliquez sur "Download free", renommez le fichier :
+
+  hero.jpg     https://unsplash.com/photos/S5DAaOX5zBk
+  inspi-1.jpg  https://unsplash.com/photos/tL7YcFZTe_M
+  inspi-2.jpg  https://unsplash.com/photos/8ze1CaTdG4w
+  inspi-3.jpg  https://unsplash.com/photos/YVZDd4jeI1Y
+  inspi-4.jpg  https://unsplash.com/photos/OoGcbDAsJ98
+
+Avant de télécharger, vérifiez que la page indique bien "Free to use under the Unsplash License"
+(et pas "Unsplash+", qui est payant).
+
+IMPORTANT
+- N'utilisez pas des photos prises sur Google Images, Instagram ou le site d'un autre salon : elles appartiennent à quelqu'un d'autre.
+- Les photos Unsplash sont des photos d'illustration : le site les présente comme des "inspirations", pas comme le travail du salon.
+- Dès que le salon envoie ses propres photos, remplacez-les avec les mêmes noms de fichiers.
